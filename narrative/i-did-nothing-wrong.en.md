@@ -2,6 +2,9 @@
 
 > Knowledge Commons Party · Mother Narrative · English
 > Primary venues: Reddit / Hacker News / DEV / Medium
+>
+> **Read the doorway story first: [It Was Using My Words](../stories/it-was-using-my-words.en.md)** — 400 words, 30 seconds.
+> That one is the short version: it stops you. This one is the long version: it makes you believe it isn't just you.
 
 ---
 
