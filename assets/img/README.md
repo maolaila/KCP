@@ -10,16 +10,16 @@
 
 | 图 | 数字 | 对应故事 | 文件 |
 |---|---|---|---|
-| 西班牙 | **98,7%** | [98-7-por-ciento](../stories/98-7-por-ciento.md) | [es-98-7.svg](es-98-7.svg) |
-| 日本 | **127.5 → 114.1** | [127-5-to-114-1](../stories/127-5-to-114-1.md) | [jp-127-5.svg](jp-127-5.svg) |
-| 德国 | **34 %** | [34-prozent](../stories/34-prozent.de.md) | [de-34-prozent.svg](de-34-prozent.svg) |
-| 韩国 | **46,0 %** | [46-percent](../stories/46-percent.ko.md) | [ko-46.svg](ko-46.svg) |
-| 美国 | **5.7 % vs 4.1 %** | [5-7-vs-4-1](../stories/5-7-vs-4-1.en.md) | [us-5-7-vs-4-1.svg](us-5-7-vs-4-1.svg) |
-| 中国 | **1,270 万 / 127 天** | [1270-wan-127-tian](../stories/1270-wan-127-tian.md) | [cn-1270wan.svg](cn-1270wan.svg) |
-| 法国 | **19,1 %** | [19-1-pour-cent](../stories/19-1-pour-cent.fr.md) | [fr-19-1.svg](fr-19-1.svg) |
-| 巴西 | **R$ 2.459** | [2459-reais](../stories/2459-reais.pt.md) | [br-2459.svg](br-2459.svg) |
-| 俄罗斯 | **8,3 % vs 2,2 %** | [8-3-vs-2-2](../stories/8-3-vs-2-2.ru.md) | [ru-8-3-vs-2-2.svg](ru-8-3-vs-2-2.svg) |
-| 意大利 | **49,9 %** | [49-9-per-cento](../stories/49-9-per-cento.it.md) | [it-49-9.svg](it-49-9.svg) |
+| 西班牙 | **98,7%** | [98-7-por-ciento](../../stories/98-7-por-ciento.md) | [es-98-7.svg](es-98-7.svg) |
+| 日本 | **127.5 → 114.1** | [127-5-to-114-1](../../stories/127-5-to-114-1.md) | [jp-127-5.svg](jp-127-5.svg) |
+| 德国 | **34 %** | [34-prozent](../../stories/34-prozent.de.md) | [de-34-prozent.svg](de-34-prozent.svg) |
+| 韩国 | **46,0 %** | [46-percent](../../stories/46-percent.ko.md) | [ko-46.svg](ko-46.svg) |
+| 美国 | **5.7 % vs 4.1 %** | [5-7-vs-4-1](../../stories/5-7-vs-4-1.en.md) | [us-5-7-vs-4-1.svg](us-5-7-vs-4-1.svg) |
+| 中国 | **1,270 万 / 127 天** | [1270-wan-127-tian](../../stories/1270-wan-127-tian.md) | [cn-1270wan.svg](cn-1270wan.svg) |
+| 法国 | **19,1 %** | [19-1-pour-cent](../../stories/19-1-pour-cent.fr.md) | [fr-19-1.svg](fr-19-1.svg) |
+| 巴西 | **R$ 2.459** | [2459-reais](../../stories/2459-reais.pt.md) | [br-2459.svg](br-2459.svg) |
+| 俄罗斯 | **8,3 % vs 2,2 %** | [8-3-vs-2-2](../../stories/8-3-vs-2-2.ru.md) | [ru-8-3-vs-2-2.svg](ru-8-3-vs-2-2.svg) |
+| 意大利 | **49,9 %** | [49-9-per-cento](../../stories/49-9-per-cento.it.md) | [it-49-9.svg](it-49-9.svg) |
 
 ---
 
