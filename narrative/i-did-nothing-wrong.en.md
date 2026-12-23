@@ -55,15 +55,22 @@ So on the last day of March, I signed something. It says:
 
 If you've ever written, drawn, translated, answered, or open-sourced anything —
 
-go check whether your work is in there.
+**don't go check whether your work is in there.**
 
-Thirty seconds. Look for yourself.
+You'll never finish checking. They say "publicly available data" — you could search for a hundred years and never find out.
 
-Then come sign.
+And you shouldn't have to.
 
-No money. No slogans.
+**Because proving it is their job, not yours.**
 
-Just sign.
+In the decades you've been alive, every word you spoke, every line you wrote, every question you answered, every complaint you posted, every error you corrected —
+all of it went in. You don't have to prove it, any more than you have to prove you breathed.
+
+So just sign.
+
+No money. No slogans. Nothing to look up.
+
+**Just sign.**
 
 ---
 
@@ -86,5 +93,5 @@ Just sign.
 
 **What we ask for is only what we wrote.**
 
-→ Check if you're in there: `https://kcp.example/in-check`
+→ No need to check. Just sign: `https://github.com/maolaila/KCP/tree/main/oath`
 → Sign: `https://github.com/maolaila/KCP/tree/main/oath`

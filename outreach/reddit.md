@@ -70,7 +70,7 @@ I'm not anti-AI. I use it for first drafts now.
 
 But here's the thing nobody told me: the model that ate my rate was trained on text that people like me gave away, believing it was a conversation.
 
-If you write publicly — blog, forum, Q&A — you're probably in a training set. There's a checker: [link]
+If you write publicly — blog, forum, Q&A — you're almost certainly in a training set. You don't need to prove it. They do.
 
 Not selling anything. Just thought this sub would want to know where the money went.
 ```
@@ -164,7 +164,7 @@ Doe v. GitHub said mostly no (and mostly on DMCA §1202(b) grounds, not licence 
 
 So: MIT gave your code away for free, on one condition. The condition didn't survive training. And the licence that was supposed to protect the commons ended up feeding the enclosure.
 
-If you maintain an OSS project and want to know whether it's in a training set — there's a checker here: [link]
+You don't have to prove your code is in there. That's their disclosure obligation, not your homework. But if you want to see what 40 models actually disclose: [link]
 
 Not asking for anything. Just think OSS maintainers should know the terms they agreed to are, in practice, unenforceable at the weights layer.
 ```

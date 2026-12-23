@@ -51,7 +51,9 @@ So on the last day of March I signed something. It says:
 
 If you've ever written, drawn, translated, answered, or open-sourced anything — go look. See if your work is in there.
 
-Thirty seconds. Then come sign.
+**Don't go check.** You'll never finish checking — they only say \publicly available data.\\
+
+**Proving it is their job, not yours.** So just sign.
 
 ---
 

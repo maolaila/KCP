@@ -53,9 +53,11 @@ So on the last day of March, I signed something. It says:
 
 > **What we ask for is only what we wrote.**
 
-If you've ever written, drawn, translated, answered, or open-sourced anything — go check. See if your work is in there.
+If you've ever written, drawn, translated, answered, or open-sourced anything —
 
-Thirty seconds. Then come sign.
+**don't go check.** They only say \publicly available data.\ You'll never finish checking.
+
+**Proving it is their job, not yours.** So just sign.
 
 ---
 

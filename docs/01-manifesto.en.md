@@ -22,25 +22,25 @@ The more people write, the stronger the model. The stronger the model, the less 
 
 > **Silent training**: a model is trained on your work — no notice, no credit, no payment, no opt-out.
 
-## III. The Claim
+## III. The first claim: to be human is to be entitled
 
-Any intelligence trained on humanity's collective knowledge owes its returns to three parties:
-
-**the writers (source), society (the commons), and the developers (labour).**
-
-All three, or none. **Knowledge and compute must be held in common, not enclosed as private property.**
-
-## III-bis. The more fundamental claim: to be human is to be entitled
-
-**This outranks the previous section.**
-
-Writers are paid first because they were taken from first — that is a **debt**.
-But who ultimately owns the returns of AI is not a copyright question. It is an **ownership** question:
+**This is the most fundamental article of the whole manifesto. It outranks all the others.**
 
 > **Humanity's collective knowledge is the common property of all human beings. The intelligence grown from it belongs to all human beings.**
 > **Regardless of nationality, occupation, language, whether you ever wrote anything, whether you are a member, whether you have money.**
 
-Hence two parallel tracks of distribution:
+**And nobody has to prove their contribution.** Because:
+
+> **To live in this world is already to have contributed.**
+> The words you spoke, the lines you wrote, the comments you posted, the questions you answered,
+> the judgements you made, the errors you corrected, the language you used, the voice you developed —
+> **all of it feeds the model.**
+>
+> **Nobody has to prove they contributed, just as nobody has to prove they breathed.**
+
+**So the burden of proof rests on the AI companies, not on people.** Their duty is to **disclose the training data** — not to make people go and check.
+
+### Two parallel tracks of distribution
 
 | | Track 1: **Royalty** | Track 2: **Human dividend** |
 |---|---|---|
@@ -54,11 +54,22 @@ Hence two parallel tracks of distribution:
 
 This is not charity, and not welfare. It is **the yield of commonly held property, which belongs to the co-owners.**
 
+> **Note: Track 2 does not depend on Track 1.**
+> Even someone who never wrote a word in their life is still a member of humanity, and still has a share.
+
+## III-bis. The three parties
+
+In the concrete arrangement of royalties, any intelligence trained on humanity's collective knowledge owes its returns to three parties:
+
+**the writers (source), society (the commons), and the developers (labour).**
+
+All three, or none. **Knowledge and compute must be held in common, not enclosed as private property.**
+
 ## IV. Five Inalienable Rights
 
 | Right | Content | Legal hook (examples) |
 |---|---|---|
-| **To know** | whether your work is in a training set | EU AI Act Art. 53 training-data summary |
+| **To know** | whether your work is in a training set | EU AI Act Art. 53 — **a duty on companies, not homework for individuals** |
 | **To consent** | to authorise or refuse commercial training | Japan Copyright Act Art. 30-4 reform space |
 | **To share** | ongoing royalties, not a one-time buyout | Collective management + statutory licence |
 | **To audit** | to verify data provenance and output attribution | Disclosure duties; burden of proof reversed |

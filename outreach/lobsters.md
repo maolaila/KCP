@@ -19,9 +19,9 @@
 ## 版本 1：工具
 
 **标题**：
-> A checker for whether your GitHub repos appear in public AI training corpora
+> What 40 commercial models actually disclose about training data (mostly: nothing)
 
-**链接**：`https://.../in-check`
+**链接**：`https://.../audit`
 
 **首条评论（自己发，Lobsters 惯例）**：
 

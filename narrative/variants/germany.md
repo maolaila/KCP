@@ -55,9 +55,9 @@ Am letzten Tag im März habe ich etwas unterschrieben. Da steht:
 
 Wenn du je geschrieben, gezeichnet, übersetzt, geantwortet oder Open Source veröffentlicht hast —
 
-schau nach, ob deins drin ist.
+**schau nicht nach.** Sie sagen nur ,öffentlich zugängliche Daten. Du wirst nie fertig mit Suchen.
 
-Dreißig Sekunden. Dann komm und unterschreib.
+**Der Beweis ist ihre Aufgabe, nicht deine.** Also unterschreib einfach.
 
 ---
 

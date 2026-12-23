@@ -129,7 +129,7 @@ LIMIT 50;
 
 ## Why bother
 
-Because "I can't prove it" is currently the strongest argument the other side has. A checker doesn't prove it either — but it moves the conversation from "trust me" to "here's a floor."
+Because **"I can't prove it"** is currently the strongest argument the other side has. The answer isn't for individuals to prove it harder — it's to reverse the burden: **disclosure should be their obligation.**
 
 Repo: [link]
 

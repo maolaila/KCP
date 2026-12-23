@@ -120,7 +120,7 @@ Doe v. GitHub went this way (mostly on §1202(b) DMCA grounds). Curious whether 
 
 **问："What's the organisation behind this?"**
 
-> [One line, no ideology.] A group of writers and devs maintaining the sheet and the checker. Charter's in the repo if you want the boring details.
+> [One line, no ideology.] A group of writers and devs maintaining the disclosure audit. Charter's in the repo if you want the boring details.
 
 ---
 
