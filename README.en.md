@@ -5,14 +5,57 @@
 
 ---
 
-## They trained on it. They never told you. They never paid you.
+## It was using my words
 
-Every word you wrote, every line you drew, every answer you posted for free —
-went into a training set. Then the model came back, and the work went away.
+Last winter I asked an AI a question.
 
-**That is not progress. That is extraction.**
+It answered fast.
 
-> **"Silent training"** — a model trained on your work, with no notice, no credit, no payment, and no opt-out.
+Two sentences in, I stopped.
+
+**That sentence was mine.**
+
+Not similar. Identical. Even the bad habit was there — when I write about code, I always end with "don't ask me how I know."
+
+It ended with that too.
+
+---
+
+Fifteen years writing code. Two thousand eight hundred and forty-seven answers, all free.
+
+Last month, AI replaced me. HR called me into a small room. Fifteen minutes.
+
+I came out holding an envelope.
+
+Twenty-seven years left on the mortgage. My daughter is in third grade. My mother got a pacemaker last year.
+
+**I did nothing wrong.**
+
+That same week, the company reported earnings. The founder posted a photo from a beach. Four words:
+
+**The future is here.**
+
+---
+
+I don't hate AI. I use it. I teach my kid to use it.
+
+What I hate is **training-without-telling** — **they used it, they never said, they never paid.**
+
+---
+
+Then I realised I never had to check whether my work was in there.
+
+**Proving it is their job, not mine.**
+
+All they have to answer is one thing: **"What did you use? Disclose it."**
+
+---
+
+[→ Read the full story](stories/it-was-using-my-words.en.md) ｜ [→ Just sign](oath/README.md)
+
+---
+
+## We are not Luddites
 
 ---
 

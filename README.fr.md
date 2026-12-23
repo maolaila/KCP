@@ -12,7 +12,7 @@ Tout est devenu données d'entraînement. Puis le modèle est revenu, et le trav
 
 **Ce n'est pas du progrès. C'est de l'accaparement.**
 
-> **« Entraînement silencieux »** — un modèle entraîné sur ton travail : sans préavis, sans crédit, sans paiement, sans droit de retrait.
+> **« Entraînement sans le dire »** — un modèle entraîné sur ton travail : sans préavis, sans crédit, sans paiement, sans droit de retrait.
 
 ---
 

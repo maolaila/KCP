@@ -47,7 +47,7 @@ In derselben Woche meldete die Firma Zahlen. Der Gründer postete ein Foto vom S
 
 Ich hasse KI nicht. Ich benutze sie. Ich bringe es meinem Kind bei.
 
-Was ich hasse, ist **stilles Training** — *sie haben damit trainiert, sie haben es mir nie gesagt, sie haben nie bezahlt.*
+Was ich hasse, ist **Training ohne Mitteilung** — *sie haben damit trainiert, sie haben es mir nie gesagt, sie haben nie bezahlt.*
 
 Am letzten Tag im März habe ich etwas unterschrieben. Da steht:
 

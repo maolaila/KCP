@@ -1,5 +1,5 @@
 ---
-name: 举证一条白训案例
+name: 举证一条白拿案例
 about: 某模型使用了人类作品训练，但未披露 / 未署名 / 未分润
 title: 'case: '
 labels: case

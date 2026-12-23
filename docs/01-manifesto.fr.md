@@ -18,9 +18,9 @@ Aujourd'hui, quelques institutions, au nom du « fair use », pratiquent la réq
 
 Plus les gens écrivent, plus le modèle est fort. Plus le modèle est fort, moins il reste de travail à ceux qui écrivent.
 
-**Nous appelons cela l'entraînement silencieux.**
+**Nous appelons cela l'entraînement sans le dire.**
 
-> **Entraînement silencieux** : un modèle entraîné sur ton travail — sans préavis, sans crédit, sans paiement, sans retrait possible.
+> **Entraînement sans le dire** : un modèle entraîné sur ton travail — sans préavis, sans crédit, sans paiement, sans retrait possible.
 
 ## III. La revendication
 
@@ -95,7 +95,7 @@ La preuve achète la crédibilité ; la licence collective achète le rapport de
 
 | Étape | Quoi | Test |
 |---|---|---|
-| Crédibilité | base de provenance, liste d'entraînement silencieux, première licence collective | **première redevance effectivement versée** |
+| Crédibilité | base de provenance, liste d'entraînement sans le dire, première licence collective | **première redevance effectivement versée** |
 | Rapport de force | lobbying, actions collectives, calcul public | une loi ou un contrat portant notre clause |
 | Pouvoir | candidatures, organismes de normalisation | une loi inspirée de ce manifeste |
 

@@ -18,9 +18,9 @@ Hoy unas pocas instituciones, en nombre del «uso justo», practican la requisic
 
 Cuantas más personas escriben, más fuerte es el modelo. Cuanto más fuerte el modelo, menos trabajo queda para quienes escriben.
 
-**A eso lo llamamos entrenamiento silencioso.**
+**A eso lo llamamos entrenamiento sin avisar.**
 
-> **Entrenamiento silencioso**: un modelo entrenado con tu obra — sin aviso, sin crédito, sin pago, sin derecho de retirada.
+> **Entrenamiento sin avisar**: un modelo entrenado con tu obra — sin aviso, sin crédito, sin pago, sin derecho de retirada.
 
 ## III. La reivindicación
 
@@ -95,7 +95,7 @@ La evidencia compra credibilidad; la licencia colectiva compra fuerza; el voto c
 
 | Etapa | Qué | Prueba |
 |---|---|---|
-| Credibilidad | base de procedencia, lista de entrenamiento silencioso, primera licencia colectiva | **primera regalía efectivamente pagada** |
+| Credibilidad | base de procedencia, lista de entrenamiento sin avisar, primera licencia colectiva | **primera regalía efectivamente pagada** |
 | Fuerza | lobby, acciones colectivas, cómputo público | una ley o contrato con nuestra cláusula |
 | Poder | candidaturas, organismos de normalización | una ley inspirada en este manifiesto |
 

@@ -43,7 +43,7 @@ That same week, the company reported earnings. The founder posted a beach photo.
 
 I don't hate AI. I use it. I'm teaching my kid to use it.
 
-What I hate is **silent training** — *they trained on it, they never told me, they never paid me.*
+What I hate is **training-without-telling** — *they trained on it, they never told me, they never paid me.*
 
 So on the last day of March I signed something. It says:
 

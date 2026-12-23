@@ -12,7 +12,7 @@ Tudo virou dado de treino. Depois o modelo voltou, e o trabalho sumiu.
 
 **Isso não é progresso. É espoliação.**
 
-> **"Treino silencioso"** — um modelo treinado com a sua obra: sem aviso, sem crédito, sem pagamento, sem direito de retirada.
+> **"Treino sem avisar"** — um modelo treinado com a sua obra: sem aviso, sem crédito, sem pagamento, sem direito de retirada.
 
 ---
 

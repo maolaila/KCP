@@ -18,9 +18,9 @@ Heute praktizieren wenige Institutionen im Namen von „Fair Use" unentgeltliche
 
 Je mehr Menschen schreiben, desto stärker das Modell. Je stärker das Modell, desto weniger Arbeit für die, die schreiben.
 
-**Wir nennen das stilles Training.**
+**Wir nennen das Training ohne Mitteilung.**
 
-> **Stilles Training**: Ein Modell wird mit deiner Arbeit trainiert — ohne Mitteilung, ohne Nennung, ohne Vergütung, ohne Widerspruch.
+> **Training ohne Mitteilung**: Ein Modell wird mit deiner Arbeit trainiert — ohne Mitteilung, ohne Nennung, ohne Vergütung, ohne Widerspruch.
 
 ## III. Die Forderung
 

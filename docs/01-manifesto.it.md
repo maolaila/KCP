@@ -18,9 +18,9 @@ Oggi poche istituzioni, in nome del «fair use», praticano la requisizione grat
 
 Più gente scrive, più il modello è forte. Più il modello è forte, meno lavoro resta a chi scrive.
 
-**Lo chiamiamo addestramento silenzioso.**
+**Lo chiamiamo addestramento senza avviso.**
 
-> **Addestramento silenzioso**: un modello addestrato sulla tua opera — senza avviso, senza credito, senza pagamento, senza diritto di ritiro.
+> **Addestramento senza avviso**: un modello addestrato sulla tua opera — senza avviso, senza credito, senza pagamento, senza diritto di ritiro.
 
 ## III. La rivendicazione
 
@@ -95,7 +95,7 @@ La prova compra credibilità; la licenza collettiva compra forza; il voto compra
 
 | Fase | Cosa | Prova |
 |---|---|---|
-| Credibilità | base di provenienza, lista di addestramento silenzioso, prima licenza collettiva | **prima royalty effettivamente pagata** |
+| Credibilità | base di provenienza, lista di addestramento senza avviso, prima licenza collettiva | **prima royalty effettivamente pagata** |
 | Forza | lobbying, azioni collettive, calcolo pubblico | una legge o un contratto con la nostra clausola |
 | Potere | candidature, enti di normazione | una legge ispirata a questo manifesto |
 

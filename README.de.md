@@ -12,7 +12,7 @@ Sie wurde Trainingsdatum. Dann kam das Modell zurück, und die Arbeit war weg.
 
 **Das ist kein Fortschritt. Das ist Aneignung.**
 
-> **„Stilles Training"** — ein Modell wurde mit deiner Arbeit trainiert: ohne Mitteilung, ohne Nennung, ohne Vergütung, ohne Widerspruchsrecht.
+> **„Training ohne Mitteilung"** — ein Modell wurde mit deiner Arbeit trainiert: ohne Mitteilung, ohne Nennung, ohne Vergütung, ohne Widerspruchsrecht.
 
 ---
 

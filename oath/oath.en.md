@@ -33,7 +33,7 @@ I, __________, swear:
 ## Three lines to remember after joining
 
 > **The enemy is the deed, not the person.**
-> We fight "silent training" — used without notice, profited from without a share. Not people who use AI. Not AI itself.
+> We fight "training-without-telling" — used without notice, profited from without a share. Not people who use AI. Not AI itself.
 >
 > **To be human is to be entitled.**
 > Those whose work was taken are paid first, because they were taken from first. But the dividend belongs to everyone — **regardless of whether they ever wrote anything, whether they are a member, whether they have money.**

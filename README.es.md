@@ -12,7 +12,7 @@ Todo se volvió datos de entrenamiento. Luego volvió el modelo, y el trabajo de
 
 **Eso no es progreso. Es despojo.**
 
-> **«Entrenamiento silencioso»** — un modelo entrenado con tu obra: sin aviso, sin crédito, sin pago, sin derecho de retirada.
+> **«Entrenamiento sin avisar»** — un modelo entrenado con tu obra: sin aviso, sin crédito, sin pago, sin derecho de retirada.
 
 ---
 

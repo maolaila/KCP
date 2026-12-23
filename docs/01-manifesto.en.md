@@ -18,9 +18,9 @@ Today a few institutions, in the name of "fair use," practise uncompensated requ
 
 The more people write, the stronger the model. The stronger the model, the less work there is for the people who write.
 
-**We call this silent training.**
+**We call this training-without-telling.**
 
-> **Silent training**: a model is trained on your work — no notice, no credit, no payment, no opt-out.
+> **Training-without-telling**: a model is trained on your work — no notice, no credit, no payment, no opt-out.
 
 ## III. The first claim: to be human is to be entitled
 

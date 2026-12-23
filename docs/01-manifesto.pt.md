@@ -18,9 +18,9 @@ Hoje algumas instituições, em nome do "uso justo", praticam requisição gratu
 
 Quanto mais gente escreve, mais forte o modelo. Quanto mais forte o modelo, menos trabalho sobra para quem escreve.
 
-**Chamamos isso de treino silencioso.**
+**Chamamos isso de treino sem avisar.**
 
-> **Treino silencioso**: um modelo treinado na sua obra — sem aviso, sem crédito, sem pagamento, sem direito de retirada.
+> **Treino sem avisar**: um modelo treinado na sua obra — sem aviso, sem crédito, sem pagamento, sem direito de retirada.
 
 ## III. A reivindicação
 
@@ -95,7 +95,7 @@ Evidência compra credibilidade; licença coletiva compra força; voto compra po
 
 | Etapa | O quê | Teste |
 |---|---|---|
-| Credibilidade | base de proveniência, lista de treino silencioso, primeira licença coletiva | **primeiro royalty efetivamente pago** |
+| Credibilidade | base de proveniência, lista de treino sem avisar, primeira licença coletiva | **primeiro royalty efetivamente pago** |
 | Força | lobby, ações coletivas, computação pública | uma lei ou contrato com nossa cláusula |
 | Poder | candidaturas, organismos de normalização | uma lei inspirada neste manifesto |
 

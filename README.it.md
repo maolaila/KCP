@@ -12,7 +12,7 @@ Tutto è diventato dato di addestramento. Poi è tornato il modello, e il lavoro
 
 **Non è progresso. È esproprio.**
 
-> **«Addestramento silenzioso»** — un modello addestrato sul tuo lavoro: senza avviso, senza credito, senza pagamento, senza diritto di ritiro.
+> **«Addestramento senza avviso»** — un modello addestrato sul tuo lavoro: senza avviso, senza credito, senza pagamento, senza diritto di ritiro.
 
 ---
 
