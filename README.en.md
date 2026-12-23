@@ -3,6 +3,10 @@
 **知公党 (Zhīgōng Dǎng) ｜ Knowledge Is Common**
 [中文](README.md) ｜ `English` ｜ [日本語](README.ja.md)
 
+> **→ [Ten Countries · Ten Numbers (WORLD.en.md)](WORLD.en.md)**
+> Spain 98.7% · Japan 127.5→114.1 · Germany 34% · Korea 46.0% · USA 5.7 vs 4.1 · China 12.7M/127 days · France 19.1% · Brazil R$2,459 · Russia 8.3 vs 2.2 · Italy 49.9%
+> **Same thing, ten shapes. Start with your own country's number.**
+
 ---
 
 ## It Was Using My Words

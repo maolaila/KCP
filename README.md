@@ -3,6 +3,10 @@
 **知识共有党 ｜ Knowledge Commons Party**
 `中文` ｜ [English](README.en.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md) ｜ [Deutsch](README.de.md) ｜ [Français](README.fr.md) ｜ [Español](README.es.md) ｜ [Português](README.pt.md) ｜ [Русский](README.ru.md) ｜ [Italiano](README.it.md)
 
+> **→ [十国 · 十个数字（WORLD.md）](WORLD.md)** ｜ [Ten Countries · Ten Numbers](WORLD.en.md)
+> 西班牙 98,7% · 日本 127.5→114.1 · 德国 34% · 韩国 46.0% · 美国 5.7 vs 4.1 · 中国 1270万/127天 · 法国 19.1% · 巴西 R$2.459 · 俄罗斯 8.3 vs 2.2 · 意大利 49.9%
+> **同一件事，十种形状。先找到你自己国家那个数字。**
+
 ---
 
 ## 它说的是我的话
@@ -333,6 +337,7 @@
 | 目录 | 内容 | 谁看 |
 |---|---|---|
 | [`stories/`](stories/) | **一个故事当门**：《它说的是我的话》，400 字，30 秒 | **所有人——先看这个** |
+| [`WORLD.md`](WORLD.md) | **十国 · 十个数字**：一张表看清同一件事的十种形状 | **想找自己国家的人** |
 | [`docs/`](docs/) | 纲领、章程、组织、仪式、理论、路线图、**谁是我们的人** | 想认真了解的人 |
 | [`narrative/`](narrative/) | 母叙事长文《我什么都没做错》及六国变体 | 读完故事、想更深的人 |
 | [`outreach/`](outreach/) | **各社区可直接复制发布的帖子** | 要帮我们传播的人 |
