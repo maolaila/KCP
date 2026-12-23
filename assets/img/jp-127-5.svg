@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="127.5 to 114.1">
+  <title>127.5 → 114.1 · 日本 2026</title>
+  <desc>45〜49歳の相対賃金。平均＝100。白地に黒、装飾なし。</desc>
+
+  <rect width="1200" height="675" fill="#ffffff"/>
+
+  <!-- 主数字 -->
+  <text x="600" y="290" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="190" font-weight="700" fill="#111111" letter-spacing="-4">127.5 → 114.1</text>
+
+  <line x1="200" y1="345" x2="1000" y2="345" stroke="#111111" stroke-width="3"/>
+
+  <text x="600" y="405" text-anchor="middle"
+        font-family="Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+        font-size="42" fill="#111111">45〜49歳の相対賃金（平均＝100）</text>
+
+  <text x="600" y="468" text-anchor="middle"
+        font-family="Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+        font-size="34" fill="#555555">2010年 → 2025年</text>
+
+  <!-- 对照：谁在涨 -->
+  <text x="600" y="548" text-anchor="middle"
+        font-family="Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+        font-size="36" font-weight="700" fill="#111111">20代は 59.3 → 67.1（上昇）</text>
+
+  <text x="600" y="606" text-anchor="middle"
+        font-family="Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+        font-size="36" font-weight="700" fill="#111111">真ん中だけ、削られている</text>
+
+  <!-- 出典 -->
+  <text x="600" y="655" text-anchor="middle"
+        font-family="Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+        font-size="22" fill="#888888">厚生労働省「賃金構造基本統計調査」</text>
+</svg>
