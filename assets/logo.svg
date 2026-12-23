@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="知公党 Knowledge Commons Party">
+  <title>知公党 · Knowledge Commons Party</title>
+  <desc>一圈指纹围成的环，环心一把钥匙——共有，就是人人有一把钥匙。</desc>
+
+  <rect width="512" height="512" fill="#ffffff"/>
+
+  <g fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round">
+    <!-- 外环指纹：由多条断续弧构成，象征众多个体围成共同 -->
+    <circle cx="256" cy="256" r="200" stroke-opacity="0.95"/>
+    <circle cx="256" cy="256" r="186" stroke-opacity="0.30" stroke-dasharray="4 14"/>
+    <circle cx="256" cy="256" r="176" stroke-opacity="0.65"/>
+
+    <!-- 指纹纹路：八段开口弧，各有偏移，像不同人的指纹拼成环 -->
+    <path d="M 256 80 A 176 176 0 0 1 404 160" stroke-opacity="0.90"/>
+    <path d="M 430 216 A 176 176 0 0 1 430 302" stroke-opacity="0.75"/>
+    <path d="M 404 356 A 176 176 0 0 1 316 428" stroke-opacity="0.90"/>
+    <path d="M 256 432 A 176 176 0 0 1 168 404" stroke-opacity="0.75"/>
+    <path d="M 108 356 A 176 176 0 0 1 82 272" stroke-opacity="0.90"/>
+    <path d="M 86 200 A 176 176 0 0 1 148 116" stroke-opacity="0.75"/>
+  </g>
+
+  <g fill="none" stroke="#111111" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 环心：一把钥匙（竖置） -->
+    <!-- 钥匙环 -->
+    <circle cx="256" cy="196" r="34"/>
+    <!-- 钥匙杆 -->
+    <path d="M 256 230 L 256 356"/>
+    <!-- 钥匙齿 -->
+    <path d="M 256 300 L 292 300 L 292 322"/>
+    <path d="M 256 334 L 282 334"/>
+  </g>
+
+  <!-- 三字诀：源 · 共 · 分 -->
+  <g fill="#111111" font-family="'Noto Sans SC','Source Han Sans SC','Hiragino Sans','Yu Gothic',sans-serif"
+     font-size="30" text-anchor="middle" letter-spacing="2">
+    <text x="256" y="466">源  ·  共  ·  分</text>
+  </g>
+</svg>

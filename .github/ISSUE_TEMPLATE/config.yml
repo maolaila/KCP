@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 我想加入（入会）
+    url: https://github.com/maolaila/KCP/tree/main/oath
+    about: 提一个 PR 到 oath/members.md，或来每月一次的入会式。免费。
+  - name: 我想提问
+    url: https://github.com/maolaila/KCP/discussions
+    about: 关于纲领、组织、技术的任何问题。
+  - name: 我想开一个支部
+    url: https://github.com/maolaila/KCP/blob/main/branches/handbook.md
+    about: 5 人即可开点，先读支部手册。

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" width="260" height="60" role="img" aria-label="知公党 member badge">
+  <title>知公党 · 会员徽章</title>
+  <desc>合并 PR 后挂在 GitHub Profile README 的徽章。</desc>
+
+  <rect x="0.5" y="0.5" width="259" height="59" rx="6" fill="#111111" stroke="#111111"/>
+
+  <!-- 迷你指纹环 + 钥匙 -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round">
+    <circle cx="32" cy="30" r="16"/>
+    <path d="M 32 14 A 16 16 0 0 1 44 20"/>
+    <path d="M 32 46 A 16 16 0 0 1 20 40"/>
+    <circle cx="32" cy="26" r="3.4"/>
+    <path d="M 32 29.4 L 32 39"/>
+    <path d="M 32 34 L 36.4 34"/>
+  </g>
+
+  <g fill="#ffffff" font-family="'Noto Sans SC','Source Han Sans SC','Hiragino Sans','Yu Gothic',sans-serif">
+    <text x="60" y="26" font-size="15" font-weight="700" letter-spacing="1">知公</text>
+    <text x="60" y="44" font-size="10.5" letter-spacing="0.4" fill-opacity="0.78">我们求的，只是我们写下的</text>
+  </g>
+</svg>

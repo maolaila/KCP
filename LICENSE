@@ -1,0 +1,50 @@
+# 授权 / Licensing
+
+## 文本与文档（`.md` 及 `docs/`、`narrative/`、`outreach/`、`oath/` 目录）
+
+**CC BY-SA 4.0** — Creative Commons Attribution-ShareAlike 4.0 International
+
+你可以自由复制、改编、再发布，包括商业用途，但须：
+1. 署名「知公党 / Knowledge Commons Party」并附本仓库链接；
+2. 以相同许可（CC BY-SA 4.0）发布衍生作品。
+
+全文：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+> 例外：`oath/oath.*.md` 中的誓词允许**逐字引用、不作改动**地用于入会仪式与宣传，无需署名。
+> 誓词是全组织的公共财产，不属于任何人。
+
+## 代码（`.js` `.py` `.ts` `.sh` 等，及 `assets/` 中的 SVG 源码）
+
+**MIT License**
+
+Copyright (c) 2026 Knowledge Commons Party contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 标志（`assets/logo.svg`、`assets/badge.svg`）
+
+商标式使用限制：
+- **允许**：本组织、经登记的支部、会员个人（徽章用于个人主页与作品署名）
+- **需授权**：任何商品、任何第三方组织的联合标识
+- **禁止**：与 AI 公司产品或政治候选人并列使用以暗示背书
+
+## 免责
+
+本仓库内容**不构成法律意见**，不构成任何司法管辖下的正式法律主张。
+所有事实性引用在公开发布前应由发布者自行核对原始来源。
