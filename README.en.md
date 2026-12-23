@@ -5,7 +5,7 @@
 
 ---
 
-## It was using my words
+## It Was Using My Words
 
 Last winter I asked an AI a question.
 
@@ -15,7 +15,7 @@ Two sentences in, I stopped.
 
 **That sentence was mine.**
 
-Not similar. Identical. Even the bad habit was there — when I write about code, I always end with "don't ask me how I know."
+Not similar. Identical. Even the bad habit was there — when I write about code, I always end with one line: *"don't ask me how I know."*
 
 It ended with that too.
 
@@ -27,7 +27,9 @@ My name is Mike Reyes. Forty-one. Austin, Texas. Fifteen years writing backend c
 
 **All free.**
 
-People emailed at 3 a.m.: "thank you, you saved my life." I kept those emails.
+People emailed at 3 a.m.: *"thank you, you saved my life."*
+
+I kept those emails. I still have them.
 
 ---
 
@@ -35,7 +37,7 @@ March 11, 4:00 p.m. HR, small conference room. Fifteen minutes.
 
 I walked out holding an envelope.
 
-Twenty-seven years left on the mortgage — $2,340 a month. My daughter's in third grade: $1,400 for after-school care. My father needs a caregiver now. My mother has a pacemaker. COBRA alone is $1,850 a month. And I still owe $34,000 on the student loan I took out in 2011.
+**Twenty-seven years left on the mortgage — $2,340 a month.** My daughter's in third grade: **$1,400** for after-school care. My father needs a caregiver now. My mother has a pacemaker. **COBRA is $1,850 a month.** And I still owe **$34,000** on the student loan I took out in 2011.
 
 **I did nothing wrong.**
 
@@ -61,7 +63,7 @@ What I hate is **training-without-telling**:
 
 Then I did the math.
 
-Fifteen years of writing, priced at what that company pays for comparable data, comes to about three years of my salary.
+Fifteen years of writing, priced at what that company pays for comparable data, comes to about **three years of my salary**.
 
 **I got zero.**
 
@@ -81,15 +83,11 @@ All they have to answer is one thing:
 
 ## But one person asking gets ignored
 
-Here's the point.
-
-Me asking alone is "a laid-off middle-aged engineer complaining."
+Me asking alone is *"a laid-off middle-aged engineer complaining."*
 
 **A million of us asking is a market. Ten million of us asking is politics.**
 
-That's why this has to spread.
-
-Not to pad a member count — because:
+That's why this has to spread. Not to pad a member count — because:
 
 > **Only together do we have the leverage to negotiate.**
 > **Only with leverage do we get back what was ours to begin with.**
@@ -98,27 +96,29 @@ Not to pad a member count — because:
 
 ## What we're up against isn't just AI
 
-Honestly: **AI was only the last hand on the scale.**
+**AI was only the last hand on the scale.**
 
 **On one side: age.**
 
-Forty-one and the resume says "fifteen years of experience." The recruiter puts it down at the first line. Same job, same output — the twenty-six-year-old costs forty percent less and doesn't ask about work-life balance.
-
-They call it a "right-sizing of the talent stack."
+Forty-one, and the resume says "fifteen years of experience." The recruiter puts it down at the first line. Same job, same output — the 26-year-old costs forty percent less and doesn't ask about work-life balance.
 
 **On the other side: this year's graduates.**
 
-They walked out with $37,000 in average student debt into the worst entry-level market since 2009. Job postings for new grads dropped by more than half in three years. **Half of them are taking jobs that don't require a degree.**
+The New York Fed puts unemployment for recent college grads at **5.7%** — higher than the **4.1%** for all workers. As recently as four years ago those two numbers were nearly identical.
 
-They call it "the new normal."
+And it's worse in tech specifically. Stanford's Erik Brynjolfsson found that workers aged **22 to 25 in AI-exposed roles saw a 16% relative employment decline** since late 2022 — while older workers in the same fields stayed flat.
 
----
+Anthropic disclosed that in a single year, the share of **junior-level new technical hires fell from 27% to 9%**.
+
+Census Bureau research: the most AI-exposed college majors saw their **likelihood of initial employment drop 5 percentage points, and starting earnings fall 13%**.
+
+That 13% is roughly what you lose when you graduate into a recession.
 
 **And in the middle: us.**
 
-Two parents — my father needs a caregiver, my mother has a pacemaker. One kid — $1,400 a month for after-school care. **COBRA at $1,850 a month** starting April. Twenty-seven years left on a 6.8% mortgage.
+Two parents, one kid, $1,850 a month in COBRA.
 
-Thirty-five is "too expensive." Fifty is "overqualified." Fifty-nine is "a diversity hire."
+Forty-one is "too expensive." Fifty is "overqualified." Fifty-nine is "a diversity hire."
 
 **This is not a failure of effort.**
 
@@ -126,9 +126,9 @@ Thirty-five is "too expensive." Fifty is "overqualified." Fifty-nine is "a diver
 
 | Who's winning | Who's paying |
 |---|---|
-| AI companies, valuations up tenfold | The 41-year-old, resume in the void |
-| Platforms taking 30% | This year's graduates, 300 applications each |
-| Landlords, rent up 40% in five years | Renters, no down payment in sight |
+| AI companies, valuations ×10 | The 41-year-old, resume in the void |
+| Platforms taking 30% | New grads, 5.7% unemployment vs 4.1% |
+| Landlords, rent up 40% in five years | Tenants, no down payment in sight |
 
 **And the material AI ate was ours to begin with.**
 
@@ -158,9 +158,7 @@ Not charity. Not welfare. **Taking back what was taken.**
 
 What we're short of isn't members. It's **people**.
 
----
-
-[→ Want the long version (2,000 words, six country variants)?](narrative/README.md)
+> Sources: [docs/10-facts.zh.md](docs/10-facts.zh.md) · [narrative/variants/usa.md](narrative/variants/usa.md)
 
 ---
 

@@ -37,11 +37,11 @@ Guardé esos correos.
 
 Salí con un sobre en la mano.
 
-**Hipoteca 980 euros al mes, variable** — subió 210 en dos años. Dos hijos: **comedor y extraescolares 380**. Mi padre lleva **dos años de dependencia**, y la **ley de dependencia cubre menos de la mitad**. Mi madre, cadera.
+**Hipoteca 980 euros al mes, variable** — subió 210 en dos años. Dos hijos: **comedor y extraescolares 380**. Mi padre lleva **dos años de dependencia**, y la ley cubre menos de la mitad. Mi madre, cadera.
 
 **No hice nada mal.**
 
-No me escaqueé. No hice «quiet quitting». No me peleé con mi jefe ni me equivoqué de bando. Trabajé más que nadie — tanto que regalé quince años de experiencia, gratis, artículo a artículo.
+No me escaqueé. No hice «quiet quitting». No me peleé con mi jefe. Trabajé más que nadie — tanto que regalé quince años de experiencia, gratis, artículo a artículo.
 
 ---
 
@@ -83,15 +83,11 @@ Solo tienen que responder una cosa:
 
 ## Pero uno solo preguntando no sirve
 
-Ese es el punto.
-
 Yo solo preguntando soy «un ingeniero cuarentón despedido que se queja».
 
 **Un millón preguntando es un mercado. Diez millones preguntando es política.**
 
-Por eso esto tiene que circular.
-
-No para inflar un censo — sino porque:
+Por eso esto tiene que circular. No para inflar un censo — sino porque:
 
 > **Solo juntos tenemos fuerza para negociar.**
 > **Y solo con fuerza recuperamos lo que era nuestro desde el principio.**
@@ -100,37 +96,37 @@ No para inflar un censo — sino porque:
 
 ## Lo que tenemos enfrente no es solo la IA
 
-Seamos claros: **la IA fue solo el último dedo en la balanza.**
+**La IA fue solo el último dedo en la balanza.**
 
 **Por un lado: la edad.**
 
-43 años, el CV dice «quince años de experiencia». El reclutador lo deja en la primera línea. Mismo puesto, mismo resultado — el de 28 cuesta un 30% menos y no protesta.
-
-Lo llaman «rejuvenecimiento de la plantilla».
+43 años, el CV dice «quince años de experiencia». El reclutador lo deja en la primera línea. Mismo puesto, mismo resultado — el de 28 cuesta un 30% menos.
 
 **Por otro lado: los que salen este año.**
 
-**El paro juvenil ronda el 25%** y el subempleo es aún mayor: contratos temporales, becarios haciendo trabajo de titulado, **prácticas sin cobrar** como única puerta de entrada.
+Mira estos números, y luego dime que es exageración.
 
-Lo llaman «flexibilidad del mercado laboral».
+**El alquiler medio en España: 1.176 euros al mes.** El salario medio de una persona joven: **menos que eso. El alquiler equivale al 98,7 % del salario medio juvenil.**（Consejo de la Juventud de España, 2026）
 
----
+**La tasa de emancipación juvenil es del 14,5 %** — mínimo histórico. La edad media para independizarse: **30,2 años**.
 
-**Y en medio: nosotros.**
+**El paro juvenil (16-24): 23,3 %.**（EPA, T3 2026）El doble de la media.
 
-Dos padres — mi padre lleva dos años de dependencia, mi madre de la cadera. Dos hijos, 380 euros de comedor y extraescolares. **Hipoteca variable que subió 210 euros en dos años.** Y una **EHPAD** (residencia) que se come la pensión de mi suegra.
+**Y el 48,9 % de los hogares jóvenes en alquiler está sobreendeudado** — más del 30 % de sus ingresos sólo para la vivienda.
+
+**Y en el medio: nosotros.**
+
+Dos padres, dos hijos, una hipoteca variable.
 
 **A los 43 «eres caro», a los 53 «no encajas», a los 63 «la pensión no llega».**
 
-**No es una historia de no haberme esforzado.**
-
-**Es una historia de cuentas mal hechas.**
+**No es una historia de no haberme esforzado. Es una historia de cuentas mal hechas.**
 
 | Quién gana | Quién paga |
 |---|---|
 | Empresas de IA, valoración ×10 | El ingeniero de 43, CV sin respuesta |
-| Plataformas, 30% de comisión | Los que salen este año, 200 solicitudes |
-| Caseros, alquiler +40% en diez años | Inquilinos, sin entrada para piso |
+| Plataformas, 30% de comisión | Los jóvenes: alquiler = 98,7 % del salario |
+| Caseros, alquiler +40% en diez años | 14,5 % de emancipación, la más baja de la historia |
 
 **Y la materia que la IA se comió era nuestra desde el principio.**
 
@@ -158,7 +154,9 @@ No es caridad. No es subsidio. **Es recuperar lo que se llevaron.**
 
 **Una sola vez compartido vale más que diez afiliaciones.**
 
-[→ ¿La versión larga (2.000 palabras, seis países)?](narrative/README.md)
+Lo que falta no son miembros. Son **personas**.
+
+> Fuentes: [docs/10-facts.zh.md](docs/10-facts.zh.md) · [narrative/variants/](narrative/variants/)
 
 ---
 

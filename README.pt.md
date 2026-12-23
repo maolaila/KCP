@@ -83,15 +83,11 @@ Só precisam responder uma coisa:
 
 ## Mas um só perguntando, ninguém responde
 
-É esse o ponto.
-
 Eu sozinho perguntando é «um engenheiro quarentão demitido reclamando».
 
 **Um milhão perguntando é mercado. Dez milhões perguntando é política.**
 
-Por isso isso tem que circular.
-
-Não para inflar número de membros — mas porque:
+Por isso isso tem que circular. Não para inflar número de membros — mas porque:
 
 > **Só juntos temos força para negociar.**
 > **E só com força recuperamos o que era nosso desde o começo.**
@@ -100,39 +96,33 @@ Não para inflar número de membros — mas porque:
 
 ## O que está na nossa frente não é só a IA
 
-Sendo honesto: **a IA foi só o último dedo na balança.**
+**A IA foi só o último dedo na balança.**
 
 **De um lado: a idade.**
 
-42 anos, currículo com «quinze anos de experiência». O recrutador larga na primeira linha. Mesma vaga, mesmo resultado — o de 27 custa 40% menos e não reclama.
-
-Chamam isso de «renovação do quadro».
+42 anos, currículo com «quinze anos de experiência». O recrutador larga na primeira linha. Mesma vaga, mesmo resultado — o de 27 custa 40% menos.
 
 **Do outro lado: quem se forma este ano.**
 
-**Desemprego entre jovens é o dobro da média**, e o que existe é **vaga PJ, contrato temporário, estágio sem bolsa**. Universidade virou pré-requisito para atendente.
+**41% dos jovens ocupados ganham até um salário mínimo**（R$ 1.621, IBGE/DIEESE, 2º tri 2026). O rendimento médio dos jovens é **R$ 2.459** — **32% menos** que os trabalhadores de 30 anos ou mais.
 
-Chamam isso de «flexibilização do mercado de trabalho».
+**A informalidade entre 18 e 24 anos é de 39,4%** — quatro em cada dez sem carteira assinada, sem FGTS, sem INSS.
 
----
+E **17,9% dos jovens de 14 a 29 anos não trabalham nem estudam**: 8,8 milhões de pessoas.
 
 **E no meio: nós.**
 
-Dois pais — meu pai com Alzheimer e cuidador de 2.300, minha mãe com pressão alta. Dois filhos — escola 890, plano de saúde 620.
-
-**Financiamento 2.100. Contrato PJ, sem aviso prévio. Sem FGTS que dê para segurar.**
+Dois pais, dois filhos, contrato PJ sem aviso prévio.
 
 **Aos 42 «está caro», aos 52 «não tem mais idade para inovar», aos 62 «o INSS não vai dar».**
 
-**Não é história de não ter me esforçado.**
-
-**É história de conta feita errada.**
+**Não é história de não ter me esforçado. É história de conta feita errada.**
 
 | Quem ganha | Quem paga |
 |---|---|
 | Empresas de IA, valuation ×10 | O engenheiro de 42, currículo no vazio |
-| Plataformas, 30% de taxa | Quem se forma agora, 300 currículos por vaga |
-| Locadores, aluguel +50% em dez anos | Inquilinos, sem entrada para casa própria |
+| Plataformas, 30% de taxa | 39,4% dos jovens, sem carteira |
+| Locadores, aluguel +50% em dez anos | 8,8 milhões sem trabalhar nem estudar |
 
 **E a matéria que a IA comeu era nossa desde o começo.**
 
@@ -160,7 +150,9 @@ Não é caridade. Não é bolsa. **É recuperar o que levaram.**
 
 **Uma vez compartilhado vale mais que dez filiações.**
 
-[→ A versão longa (2.000 palavras, seis países)?](narrative/README.md)
+O que falta não são membros. São **pessoas**.
+
+> Fontes: [docs/10-facts.zh.md](docs/10-facts.zh.md) · [narrative/variants/](narrative/variants/)
 
 ---
 

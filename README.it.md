@@ -37,7 +37,7 @@ Quelle mail le ho ancora.
 
 Sono uscito con una busta in mano.
 
-**Mutuo 890 euro al mese.** Due figli: **asilo 480, mensa e attività 260**. Mio padre è **non autosufficiente da due anni**, badante **1 400 euro**, e l'indennità di accompagnamento ne copre meno della metà. Mia madre ha un pacemaker.
+**Mutuo 890 euro al mese.** Due figli: **asilo 480, mensa e attività 260**. Mio padre è **non autosufficiente da due anni**, badante **1 400 euro**, e l'indennità ne copre meno della metà. Mia madre ha un pacemaker.
 
 **Non ho fatto niente di sbagliato.**
 
@@ -83,15 +83,11 @@ Devono rispondere a una cosa sola:
 
 ## Ma uno solo che chiede viene ignorato
 
-Il punto è questo.
-
 Io da solo che chiedo sono «un ingegnere quarantenne licenziato che si lamenta».
 
 **Un milione che chiede è un mercato. Dieci milioni che chiedono è politica.**
 
-Per questo deve girare.
-
-Non per gonfiare il numero di iscritti — ma perché:
+Per questo deve girare. Non per gonfiare il numero di iscritti — ma perché:
 
 > **Solo insieme abbiamo la forza per negoziare.**
 > **E solo con la forza riprendiamo quello che era nostro fin dall'inizio.**
@@ -100,39 +96,37 @@ Non per gonfiare il numero di iscritti — ma perché:
 
 ## Quello che ci sta davanti non è solo l'IA
 
-Sinceramente: **l'IA è stato solo l'ultimo dito sulla bilancia.**
+**L'IA è stato solo l'ultimo dito sulla bilancia.**
 
 **Da un lato: l'età.**
 
-43 anni, il CV dice «quindici anni di esperienza». Il recruiter lo posa alla prima riga. Stesso lavoro, stesso risultato — quello di 28 costa il 30% in meno e non protesta.
+43 anni, il CV dice «quindici anni di esperienza». Il recruiter lo posa alla prima riga. Stesso lavoro, stesso risultato — quello di 28 costa il 30% in meno.
 
-Lo chiamano «ringiovanimento dell'organico».
+**Dall'altro lato: i giovani.**
 
-**Dall'altro lato: i laureati di quest'anno.**
+**La disoccupazione giovanile (15-24) è al 20,3%**（ISTAT, agosto 2026), contro il **6,2%** generale. Tre volte tanto.
 
-**Precariato su tutta la linea** — tirocini gratuiti, contratti a progetto, «esperienza richiesta» per un posto da junior. **Il posto fisso è un ricordo dei genitori.**
+**Il 49,9% dei 15-24enni ha un contratto a termine.** Tra i 15-29enni è il **31,3%**.
 
-Lo chiamano «flessibilità del mercato del lavoro».
+E **il 61,4% dei giovani part-time è involontario** — vorrebbero lavorare a tempo pieno e non trovano. La media UE è 18,2%.
 
----
+**Il 13,3% dei 15-29enni non studia e non lavora**（NEET). Al Sud, **23,3%**.
+
+E gli stipendi: **un lavoratore sotto i 30 anni guadagna il 36,4% in meno** di uno over 50. Un terzo dei lavoratori vulnerabili ha più di 34 anni.
 
 **E in mezzo: noi.**
 
-Due genitori — mio padre non autosufficiente, badante 1.400 euro; mia madre col pacemaker. Due figli — asilo 480, mensa 260.
-
-**Mutuo 890 euro. Indennità di accompagnamento che copre meno della metà.**
+Due genitori, due figli, mutuo 890 euro.
 
 **A 43 «sei caro», a 53 «non sei più nel giro», a 63 «la pensione non basta».**
 
-**Non è una storia di scarso impegno.**
-
-**È una storia di conti sbagliati.**
+**Non è una storia di scarso impegno. È una storia di conti sbagliati.**
 
 | Chi guadagna | Chi paga |
 |---|---|
 | Aziende di IA, valutazione ×10 | L'ingegnere di 43, CV nel vuoto |
-| Piattaforme, 30% di commissione | I laureati di quest'anno, 200 candidature |
-| Proprietari, affitti +40% in dieci anni | Inquilini, senza caparra per comprare |
+| Piattaforme, 30% di commissione | I 15-24enni, 20,3% di disoccupazione |
+| Proprietari, affitti +40% in dieci anni | Un giovane su due a tempo determinato |
 
 **E la materia che l'IA ha mangiato era nostra fin dall'inizio.**
 
@@ -160,7 +154,9 @@ Non è carità. Non è assistenzialismo. **È riprendersi quello che è stato pr
 
 **Una condivisione vale dieci iscrizioni.**
 
-[→ La versione lunga (2.000 parole, sei paesi)?](narrative/README.md)
+Quello che manca non sono iscritti. Sono **persone**.
+
+> Fonti: [docs/10-facts.zh.md](docs/10-facts.zh.md) · [narrative/variants/](narrative/variants/)
 
 ---
 

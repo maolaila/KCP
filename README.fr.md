@@ -37,11 +37,11 @@ Le 11 mars, 16 h. RH, petite salle de réunion. Quinze minutes.
 
 Je suis ressorti avec une enveloppe.
 
-**Loyer 1 380 euros.** Deux enfants — **crèche 620 euros, cantine et études 340**. **CDD** depuis quatre ans, renouvelé de trimestre en trimestre. Ma mère est en **EHPAD** depuis l'an dernier : **2 400 euros par mois**, dont 1 100 à notre charge.
+**Loyer 1 380 euros.** Deux enfants — **crèche 620, cantine et études 340**. **CDD** depuis quatre ans. Ma mère est en **EHPAD** depuis l'an dernier : **2 400 euros par mois**, dont 1 100 à notre charge.
 
 **Je n'ai rien fait de mal.**
 
-Je n'ai pas tiré au flanc. Je n'ai pas fait de « quiet quitting ». Je ne me suis pas disputé avec mon manager. J'ai travaillé plus que quiconque — tellement que j'ai offert quinze ans d'expertise, gratuitement, un article à la fois.
+Je n'ai pas tiré au flanc. Je n'ai pas fait de « quiet quitting ». Je n'ai pas fait de vagues. J'ai travaillé plus que quiconque — tellement que j'ai offert quinze ans d'expertise, gratuitement, un article à la fois.
 
 ---
 
@@ -83,15 +83,11 @@ Ils n'ont qu'une phrase à répondre :
 
 ## Mais une seule personne qui demande, on l'ignore
 
-Voilà le point.
-
 Moi seul qui demande, c'est « un ingénieur quadragénaire licencié qui râle ».
 
 **Un million qui demandent, c'est un marché. Dix millions qui demandent, c'est de la politique.**
 
-C'est pour ça qu'il faut que ça circule.
-
-Pas pour gonfler un nombre d'adhérents — parce que :
+C'est pour ça qu'il faut que ça circule. Pas pour gonfler un nombre d'adhérents — parce que :
 
 > **C'est ensemble seulement qu'on a le rapport de force pour négocier.**
 > **Et avec ce rapport de force, on récupère ce qui était à nous depuis le début.**
@@ -100,39 +96,33 @@ Pas pour gonfler un nombre d'adhérents — parce que :
 
 ## Ce à quoi on se cogne, ce n'est pas que l'IA
 
-Honnêtement : **l'IA n'a été que le dernier doigt sur la balance.**
+**L'IA n'a été que le dernier doigt sur la balance.**
 
 **D'un côté : l'âge.**
 
-42 ans, CV avec « quinze ans d'expérience ». Le recruteur le pose à la première ligne. Même poste, même résultat — le jeune de 27 ans coûte 30 % de moins et ne réclame pas.
+42 ans, CV avec « quinze ans d'expérience ». Le recruteur le pose à la première ligne. Même poste, même résultat — le jeune de 27 ans coûte 30 % de moins.
 
-Ils appellent ça « rééquilibrage de la pyramide des âges ».
+**De l'autre côté : les jeunes.**
 
-**De l'autre côté : les diplômés de cette année.**
+**Les 15-24 ans sont 19,1 % en CDD et 4,6 % en intérim** — contre 6,4 % et 1,5 % pour les 25 ans et plus（Insee 2025). Et le chômage des jeunes est remonté à **19,8 %** en 2025 (+1,0 point en un an).
 
-**CDD, intérim, alternance** — la sortie d'école, c'est rarement un CDI. **Stage sans gratification**, puis « une première expérience exigée pour un poste de débutant ». Et pour ceux qui viennent de quartiers populaires : le nom de famille sur le CV suffit à ne pas être rappelé.
+Le résultat : **un jeune sur quatre vit encore chez ses parents à 23 ans.** Et ce n'est pas par confort. L'INJEP le dit noir sur blanc : la précarité de l'emploi est **le principal obstacle** à l'autonomie. Un emploi en CDD, un loyer parisien, et le calcul ne passe pas.
 
-Ils appellent ça « flexibilisation du marché du travail ».
-
----
+À Paris, **le loyer est 40 % plus cher** qu'ailleurs.
 
 **Et au milieu : nous.**
 
-Deux parents — ma mère est en EHPAD, mon père a un pacemaker. Deux enfants, 960 euros de garde et de cantine.
-
-**Loyer 1 380 euros. EHPAD 2 400, dont 1 100 à notre charge. CDD qui s'arrête en juin.**
+Deux parents, deux enfants, loyer 1 380 euros.
 
 **À 42 ans on est « trop cher », à 52 « plus dans le moule », à 62 « la retraite ne suffira pas ».**
 
-**Ce n'est pas une histoire d'effort.**
-
-**C'est une histoire de comptes mal faits.**
+**Ce n'est pas une histoire d'effort. C'est une histoire de comptes mal faits.**
 
 | Qui gagne | Qui paie |
 |---|---|
 | Les entreprises d'IA, valorisation ×10 | L'ingénieur de 42 ans, CV sans réponse |
-| Les plateformes, 30 % de commission | Les diplômés, 200 candidatures pour un poste |
-| Les bailleurs, loyers +35 % en dix ans | Les locataires, jamais propriétaires |
+| Les plateformes, 30 % de commission | Les 15-24 ans, 19,8 % de chômage |
+| Les bailleurs, loyers +35 % en dix ans | Un jeune sur quatre, encore chez ses parents à 23 ans |
 
 **Et la matière que l'IA a mangée était à nous depuis le début.**
 
@@ -160,7 +150,9 @@ Pas de la charité. Pas de l'assistanat. **Reprendre ce qui a été pris.**
 
 **Un seul partage vaut dix adhésions.**
 
-[→ La version longue (2 000 mots, six pays) ?](narrative/README.md)
+Ce qui manque, ce ne sont pas des membres. Ce sont des **gens**.
+
+> Sources : [docs/10-facts.zh.md](docs/10-facts.zh.md) · [narrative/variants/](narrative/variants/)
 
 ---
 
