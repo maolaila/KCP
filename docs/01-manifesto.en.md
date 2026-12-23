@@ -30,6 +30,30 @@ Any intelligence trained on humanity's collective knowledge owes its returns to 
 
 All three, or none. **Knowledge and compute must be held in common, not enclosed as private property.**
 
+## III-bis. The more fundamental claim: to be human is to be entitled
+
+**This outranks the previous section.**
+
+Writers are paid first because they were taken from first — that is a **debt**.
+But who ultimately owns the returns of AI is not a copyright question. It is an **ownership** question:
+
+> **Humanity's collective knowledge is the common property of all human beings. The intelligence grown from it belongs to all human beings.**
+> **Regardless of nationality, occupation, language, whether you ever wrote anything, whether you are a member, whether you have money.**
+
+Hence two parallel tracks of distribution:
+
+| | Track 1: **Royalty** | Track 2: **Human dividend** |
+|---|---|---|
+| To whom | Rights holders whose work was actually used | **Every human being, simply for being human** |
+| Basis | How much was used | Per capita (strictly equal) |
+| Nature | **Debt** — something was taken from you | **Property** — you were always a co-owner |
+| When | Negotiable now | Medium term; needs legislation and a trust |
+| Logic | Repay the debt first | Then distribute the dividend |
+
+**In one line: repay the debt first, then pay the dividend. Debt to those who were taken from; dividend to everyone.**
+
+This is not charity, and not welfare. It is **the yield of commonly held property, which belongs to the co-owners.**
+
 ## IV. Five Inalienable Rights
 
 | Right | Content | Legal hook (examples) |

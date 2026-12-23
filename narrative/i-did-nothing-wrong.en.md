@@ -86,5 +86,5 @@ Just sign.
 
 **What we ask for is only what we wrote.**
 
-→ Check if you're in there: `https://xinhuo.example/in-check`
+→ Check if you're in there: `https://kcp.example/in-check`
 → Sign: `https://github.com/maolaila/KCP/tree/main/oath`
