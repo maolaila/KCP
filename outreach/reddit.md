@@ -39,12 +39,16 @@ Two things I learned that surprised me:
 
 2. The opt-out mechanisms that exist are per-crawl, not per-work. You can tell Common Crawl to exclude your domain. You cannot tell a model "remove my translations."
 
-I'm not asking anyone to sign anything. Just — check the sheet, see if your language pair is in there.
+I'm not asking anyone to sign anything. Just — look at the sheet, and notice the gap between "we disclose our sources" and "you can find your own work."
 
 (Disclosure: I help maintain this list. It's CC BY-SA, corrections welcome.)
 ```
 
 **为什么这样写**：开头给身份和数字，中间给两个"我原来不知道"的发现，结尾不要求任何行动。Reddit 最恨"要求你行动"。
+
+> **注意**：结尾不要写「check the sheet, see if your language pair is in there」——
+> 那会让人以为自己得先自证。改成「看披露和可查证之间的那道坎」，
+> 主语从「你」变成「他们」。
 
 ---
 
@@ -193,6 +197,12 @@ Not asking for anything. Just think OSS maintainers should know the terms they a
 
 > Statutory licence + collective bargaining. Training stays legal, but paid. Rates set by negotiation, like music licensing. Not abolition — pricing.
 
+**问："Where can I see the numbers for my country?"**
+
+> We keep one story per country, each built around a single verifiable figure:
+> Spain 98.7% (rent ÷ young salary) · Japan 127.5→114.1 (relative wage of 45–49) · Germany 34% (under-25 fixed-term) · Korea 46.0% (youth non-regular) · US 5.7% vs 4.1% (recent grads vs all) · China 12.7M grads / 127 days · France 19.1% (youth CDD) · Brazil R$2,459 · Russia 8.3% vs 2.2% · Italy 49.9% (under-25 fixed-term).
+> Index: [link]
+
 ---
 
 ## 发完之后
@@ -200,4 +210,9 @@ Not asking for anything. Just think OSS maintainers should know the terms they a
 1. **48 小时内回每一条评论**（哪怕只回一个 emoji）
 2. 在 `outreach/log.md` 记一笔
 3. **不要在同一天发第二个 sub**
-4. 有人问细节 → 引导到仓库，不引导到"来加入我们"
+4. 有人问细节 → 引导到对应的**国家专题**，不引导到"来加入我们"
+
+> **一条重要变化**：
+> 以前是「引导到仓库首页」。现在**引导到那个国家的专题**。
+> 因为每个人只会关心自己国家的那个数字。
+> 把他引到首页 = 让他自己找 = 他走了。

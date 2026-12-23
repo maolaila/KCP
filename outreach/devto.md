@@ -73,11 +73,13 @@ Nobody voted on that. It just happened.
 
 Not smashing machines. Collecting signatures for a statutory licence proposal — training stays legal, but paid, with rates set by collective bargaining. Same structure as music licensing. Not abolition, pricing.
 
-The sheet and the checker are open:
+**And the burden of proof is theirs, not yours.**
 
-- Sheet: [link]
-- Checker: [link]
-- Charter: [link]
+You don't have to prove your code is in their training set. They have to disclose what they used. That's the whole ask.
+
+- The disclosure audit: [link]
+- The charter: [link]
+- Just sign (optional, free): [link]
 
 ## #discuss
 
@@ -91,49 +93,71 @@ I genuinely don't know. I lean toward "not achievable directly, but achievable s
 ## 版本 2：纯技术（给不想听故事的读者）
 
 **标题**：
-> Building a Training-Data Checker with DuckDB and The Stack
+> Auditing 40 AI Models with DuckDB: Who Discloses Training Data?
 
 **标签**：`duckdb` `opensource` `ai` `tutorial`
 
 **正文**：
 
 ```markdown
-A short write-up of how the "am I in the training set" checker works, because a few people asked.
+A short write-up of how we score 40 commercial models for training-data disclosure, because a few people asked.
 
 ## The problem
 
-Public training corpora are huge (The Stack is ~3TB compressed), and you want to answer "is this GitHub handle in here" in under a second.
+You want to answer one question per model: **if I'm a rights holder, can I find out whether my work is in there?**
+
+Most model cards answer "what categories of data" and stop. That's not the question.
 
 ## The approach
 
-1. Build a Parquet index of `(repo_owner, repo_name, file_path)` from The Stack's metadata — no file contents, just paths. That's ~200MB.
-2. Load into DuckDB.
-3. Query with a normalised handle, plus fuzzy variants.
+Score five dimensions, one point each:
+
+1. Names source **categories**
+2. Names specific **datasets**
+3. Gives **collection dates**
+4. Gives **licence types** per source
+5. **Lets a rights holder verify a specific work**
+
+Then store it all in a single DuckDB table so the sheet stays queryable:
 
 ```sql
-SELECT repo_owner, repo_name, count(*) AS files
-FROM stack_index
-WHERE lower(repo_owner) = lower(?)
-GROUP BY 1, 2
-ORDER BY files DESC
-LIMIT 50;
+SELECT company, model, score_total,
+       score_categories, score_datasets, score_dates,
+       score_licences, score_verifiable
+FROM disclosure_audit
+ORDER BY score_total ASC;
 ```
 
-4. Serve via a tiny Next.js API route. DuckDB reads the file directly, no server.
+## What we found
 
-## What it gets wrong
+| Score | Models |
+|---|---|
+| 5 / 5 | **0** |
+| 3–4 | 4 |
+| 1–2 | 5 |
+| **0** | **31** |
 
-- **False negatives**: only sees public corpora. Commercial sets are invisible.
-- **Fuzzy matching is hard**: `foo-bar` vs `foobar` vs `FooBar`.
-- **Images**: currently text/code only.
+**Zero models let a rights holder check whether their own work is included.**
 
-## Why bother
+The gap between 4 and 5 is the whole point. "We trained on Common Crawl, 2019–2023, mixed licences" is a perfect 4 — fully compliant — and you still can't find your own page.
 
-Because **"I can't prove it"** is currently the strongest argument the other side has. The answer isn't for individuals to prove it harder — it's to reverse the burden: **disclosure should be their obligation.**
+## Why this matters for devs
+
+Your MIT-licensed code says the notice "shall be included in all copies or substantial portions of the Software."
+
+If weights aren't a "copy," that condition evaporates at the weights layer. Every OSS licence, downgraded to public domain by default.
+
+Nobody voted on that.
+
+## Why publish the audit at all
+
+Because **"I can't prove it"** is currently the strongest argument the other side has.
+
+The answer isn't for individuals to prove it harder — it's to reverse the burden: **disclosure should be their obligation, not your homework.**
 
 Repo: [link]
 
-PRs welcome, especially on fuzzy matching.
+Corrections welcome — every score needs a citation.
 ```
 
 ---
@@ -149,6 +173,12 @@ DEV 的评论比 HN 温和，但有一个 DEV 特有的问题：
 **问："How do I join?"**
 
 > Sign the oath (it's a text file, takes 30 seconds): [link]. No dues, no meetings unless you want them.
+>
+> Or don't join at all — just share the number. **One share is worth ten sign-ups.**
+
+**问："Do I need to check whether my code is in there?"**
+
+> No. That's their job, not yours. You never have to prove it. All we ask is that they disclose.
 
 ---
 

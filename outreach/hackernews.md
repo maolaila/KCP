@@ -68,11 +68,13 @@ Results:
 - 9/40 scored 1–2
 - 31/40 scored 0
 
-The gap between 4 and 5 is the interesting one. You can disclose "we used Common Crawl, 2019–2023, mixed licences" and still not let anyone check whether *their* page is in there. That's disclosure as compliance theatre.
+The gap between 4 and 5 is the interesting one. "We used Common Crawl, 2019–2023, mixed licences" is a perfect 4 — fully compliant. And you still can't tell whether *your* page is in it. That's disclosure as compliance theatre.
 
 Sheet + methodology: [link]
 
 Open question for HN: is per-work verifiability even technically achievable, or is "category-level disclosure" the realistic ceiling?
+
+(Note: this is not "am I in the training set" homework for individuals. The whole argument is that the burden should sit with the model provider, not the rights holder.)
 ```
 
 ---
