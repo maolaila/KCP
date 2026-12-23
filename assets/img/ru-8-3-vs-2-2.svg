@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="8,3 vs 2,2">
+  <title>8,3 % vs 2,2 % · Россия 2026</title>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="330" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="180" font-weight="700" fill="#111111" letter-spacing="-5">8,3 %</text>
+  <text x="600" y="290" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="56" fill="#888888">vs</text>
+  <text x="880" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="180" font-weight="700" fill="#111111" letter-spacing="-5">2,2 %</text>
+  <text x="330" y="352" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="30" fill="#555555">до 25 лет</text>
+  <text x="880" y="352" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="30" fill="#555555">все 15+</text>
+  <line x1="180" y1="404" x2="1020" y2="404" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="474" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="40" font-weight="700" fill="#111111">40,9 % безработных</text>
+  <text x="600" y="526" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="40" font-weight="700" fill="#111111">никогда не работали</text>
+  <text x="600" y="600" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="26" fill="#555555">25 лет и младше — 29,2 % всех безработных</text>
+  <text x="600" y="648" text-anchor="middle"
+        font-family="Noto Sans, Arial, sans-serif"
+        font-size="22" fill="#888888">Росстат · авг 2026 / III кв. 2025</text>
+</svg>

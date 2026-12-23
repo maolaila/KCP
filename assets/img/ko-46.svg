@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="46.0%">
+  <title>46,0 % · 한국 2026</title>
+  <desc>청년(15~29) 비정규직 비율. 흰 바탕에 검정, 장식 없음.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="600" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="270" font-weight="700" fill="#111111" letter-spacing="-6">46,0 %</text>
+  <line x1="240" y1="352" x2="960" y2="352" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="408" text-anchor="middle"
+        font-family="Noto Sans KR, Malgun Gothic, sans-serif"
+        font-size="40" fill="#111111">청년(15~29) 비정규직 비율</text>
+  <text x="600" y="472" text-anchor="middle"
+        font-family="Noto Sans KR, Malgun Gothic, sans-serif"
+        font-size="32" fill="#555555">2003년 31.8 % → 2026년 46.0 %</text>
+  <text x="600" y="552" text-anchor="middle"
+        font-family="Noto Sans KR, Malgun Gothic, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">청년 정규직, 23년 새 107만개 감소</text>
+  <text x="600" y="604" text-anchor="middle"
+        font-family="Noto Sans KR, Malgun Gothic, sans-serif"
+        font-size="26" fill="#555555">역대 최고치</text>
+  <text x="600" y="652" text-anchor="middle"
+        font-family="Noto Sans KR, Malgun Gothic, sans-serif"
+        font-size="22" fill="#888888">국가데이터처 경제활동인구조사</text>
+</svg>

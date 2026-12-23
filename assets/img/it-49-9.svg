@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="49,9 %">
+  <title>49,9 % · Italia 2026</title>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="600" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="270" font-weight="700" fill="#111111" letter-spacing="-6">49,9 %</text>
+  <line x1="240" y1="352" x2="960" y2="352" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="408" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="40" fill="#111111">contratti a termine, 15–24 anni</text>
+  <text x="600" y="472" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="32" fill="#555555">tutti i dipendenti: 10,8 %</text>
+  <text x="600" y="552" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">61,4 % dei giovani part-time</text>
+  <text x="600" y="600" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">è involontario (UE: 18,2 %)</text>
+  <text x="600" y="652" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="22" fill="#888888">Eurostat / ISTAT, 2025</text>
+</svg>

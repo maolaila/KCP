@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="19,1 %">
+  <title>19,1 % · France 2026</title>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="600" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="270" font-weight="700" fill="#111111" letter-spacing="-6">19,1 %</text>
+  <line x1="240" y1="352" x2="960" y2="352" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="408" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="40" fill="#111111">CDD chez les 15–24 ans</text>
+  <text x="600" y="472" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="32" fill="#555555">25 ans et + :  6,4 %</text>
+  <text x="600" y="552" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">Un quart des 23 ans vit encore</text>
+  <text x="600" y="600" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">chez ses parents</text>
+  <text x="600" y="652" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="22" fill="#888888">Insee 2025 · INJEP 2026</text>
+</svg>

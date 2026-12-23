@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="1270万 127天">
+  <title>1,270 万 / 127 天 · 中国 2026</title>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="600" y="228" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="120" font-weight="700" fill="#111111" letter-spacing="-3">1,270 万</text>
+  <text x="600" y="278" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="34" fill="#555555">2026 届高校毕业生</text>
+  <line x1="300" y1="318" x2="900" y2="318" stroke="#111111" stroke-width="2"/>
+  <text x="600" y="412" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="120" font-weight="700" fill="#111111" letter-spacing="-3">127 天</text>
+  <text x="600" y="462" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="34" fill="#555555">35 岁以上平均求职周期</text>
+  <line x1="180" y1="512" x2="1020" y2="512" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="576" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="34" font-weight="700" fill="#111111">两头同时堵住了</text>
+  <text x="600" y="648" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="22" fill="#888888">教育部 / 智联招聘</text>
+</svg>

@@ -6,13 +6,20 @@
 
 ---
 
-## 已做好的图
+## 已做好的图（十国全部完成）
 
-| 图 | 数字 | 用在哪 | 文件 |
+| 图 | 数字 | 对应故事 | 文件 |
 |---|---|---|---|
-| 西班牙 | **98,7%** | [98-7-por-ciento.md](../stories/98-7-por-ciento.md) | [es-98-7.svg](es-98-7.svg) |
-| 日本 | **127.5 → 114.1** | [127-5-to-114-1.md](../stories/127-5-to-114-1.md) | [jp-127-5.svg](jp-127-5.svg) |
-| 德国 | **34 %** | [34-prozent.de.md](../stories/34-prozent.de.md) | [de-34-prozent.svg](de-34-prozent.svg) |
+| 西班牙 | **98,7%** | [98-7-por-ciento](../stories/98-7-por-ciento.md) | [es-98-7.svg](es-98-7.svg) |
+| 日本 | **127.5 → 114.1** | [127-5-to-114-1](../stories/127-5-to-114-1.md) | [jp-127-5.svg](jp-127-5.svg) |
+| 德国 | **34 %** | [34-prozent](../stories/34-prozent.de.md) | [de-34-prozent.svg](de-34-prozent.svg) |
+| 韩国 | **46,0 %** | [46-percent](../stories/46-percent.ko.md) | [ko-46.svg](ko-46.svg) |
+| 美国 | **5.7 % vs 4.1 %** | [5-7-vs-4-1](../stories/5-7-vs-4-1.en.md) | [us-5-7-vs-4-1.svg](us-5-7-vs-4-1.svg) |
+| 中国 | **1,270 万 / 127 天** | [1270-wan-127-tian](../stories/1270-wan-127-tian.md) | [cn-1270wan.svg](cn-1270wan.svg) |
+| 法国 | **19,1 %** | [19-1-pour-cent](../stories/19-1-pour-cent.fr.md) | [fr-19-1.svg](fr-19-1.svg) |
+| 巴西 | **R$ 2.459** | [2459-reais](../stories/2459-reais.pt.md) | [br-2459.svg](br-2459.svg) |
+| 俄罗斯 | **8,3 % vs 2,2 %** | [8-3-vs-2-2](../stories/8-3-vs-2-2.ru.md) | [ru-8-3-vs-2-2.svg](ru-8-3-vs-2-2.svg) |
+| 意大利 | **49,9 %** | [49-9-per-cento](../stories/49-9-per-cento.it.md) | [it-49-9.svg](it-49-9.svg) |
 
 ---
 
@@ -36,7 +43,7 @@
 | 主色 | `#111111` 近黑 |
 | 次要文字 | `#555555` |
 | 来源小字 | `#888888` |
-| 字体 | Helvetica / Arial（西文）、Noto Sans JP（日文） |
+| 字体 | Helvetica / Arial（西文）、Noto Sans JP（日）、Noto Sans KR（韩）、Noto Sans SC（中） |
 | 装饰 | **无。** 不用渐变色、不用阴影、不用图标、不用 logo |
 
 > **不要在这张图上放 logo。** logo 会让人以为是广告。
@@ -44,7 +51,7 @@
 
 ---
 
-## 三张图的共同结构
+## 六行结构
 
 ```
 ┌──────────────────────────────────┐
@@ -67,36 +74,20 @@
 
 ---
 
-## 转成图片的方法
+## 转成图片
 
 SVG 可以直接用，也可以转 PNG（社交平台对 PNG 支持更好）：
 
 ```bash
-# 用 Inkscape
+# Inkscape
 inkscape es-98-7.svg --export-type=png --export-width=1200 -o es-98-7.png
 
-# 或用 rsvg-convert
+# rsvg-convert
 rsvg-convert -w 1200 es-98-7.svg -o es-98-7.png
 ```
 
-**注意**：日文图里的「賃金構造基本統計調査」需要字体支持。
-转 PNG 前确认系统装了 Noto Sans JP，否则会变成方块。
-
----
-
-## 还缺的图
-
-| 图 | 数字 | 什么时候做 |
-|---|---|---|
-| 中国 | **1270 万** 毕业生 / **127 天** 求职周期 | 投放中文社区前 |
-| 韩国 | **46.0%** 青年非正规 | 投放韩国社区前 |
-| 美国 | **5.7% vs 4.1%** 应届生 vs 全体 | 投放 Reddit / HN 前 |
-| 法国 | **19.1%** 青年 CDD | 投放法国社区前 |
-| 巴西 | **R$ 2,459** 青年平均收入 | 投放巴西社区前 |
-| 俄罗斯 | **8.3% vs 2.2%** | 投放俄语社区前 |
-| 意大利 | **49.9%** 24 岁以下定期合同 | 投放意大利社区前 |
-
-**规则：一次只做一张。做太多会分散。**
+**注意**：中日韩文图需要字体支持。
+转 PNG 前确认系统装了 Noto Sans JP / KR / SC，否则会变成方块。
 
 ---
 
@@ -106,3 +97,7 @@ rsvg-convert -w 1200 es-98-7.svg -o es-98-7.png
 >
 > 「白拿」是概念，不是视觉。画出来就变土了。
 > **让它只出现在文字里，一个字都不配图。**
+
+---
+
+**用了不告我，赚了不分我。**

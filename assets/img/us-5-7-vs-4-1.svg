@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="5.7 vs 4.1">
+  <title>5.7 % vs 4.1 % · USA 2026</title>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="330" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="180" font-weight="700" fill="#111111" letter-spacing="-5">5.7 %</text>
+  <text x="600" y="290" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="56" fill="#888888">vs</text>
+  <text x="880" y="300" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="180" font-weight="700" fill="#111111" letter-spacing="-5">4.1 %</text>
+  <text x="330" y="352" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="30" fill="#555555">recent grads</text>
+  <text x="880" y="352" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="30" fill="#555555">all workers</text>
+  <line x1="180" y1="404" x2="1020" y2="404" stroke="#111111" stroke-width="3"/>
+  <text x="600" y="472" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="38" fill="#111111">Four years ago these two numbers</text>
+  <text x="600" y="522" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="38" fill="#111111">were almost equal.</text>
+  <text x="600" y="600" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="26" fill="#555555">Ages 22–27 with a bachelor's or higher</text>
+  <text x="600" y="648" text-anchor="middle"
+        font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="22" fill="#888888">NY Fed, June 2026</text>
+</svg>
