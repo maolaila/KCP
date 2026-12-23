@@ -5,14 +5,162 @@
 
 ---
 
-## Sie haben damit trainiert. Sie haben es nie gesagt. Sie haben nie gezahlt.
+## Sie hat meine Worte benutzt
 
-Jedes Wort, das du geschrieben hast. Jede Linie, die du gezeichnet hast. Jede Antwort, die du kostenlos gepostet hast.
-Sie wurde Trainingsdatum. Dann kam das Modell zurück, und die Arbeit war weg.
+Letzten Winter stellte ich einer KI eine Frage.
 
-**Das ist kein Fortschritt. Das ist Aneignung.**
+Sie antwortete schnell.
 
-> **„Training ohne Mitteilung"** — ein Modell wurde mit deiner Arbeit trainiert: ohne Mitteilung, ohne Nennung, ohne Vergütung, ohne Widerspruchsrecht.
+Beim zweiten Satz hielt ich inne.
+
+**Dieser Satz war meiner.**
+
+Nicht ähnlich. **Wortgleich.** Sogar meine schlechte Angewohnheit war noch da — wenn ich über Code schreibe, hänge ich immer einen Satz an: »frag nicht, woher ich das weiß.«
+
+Der Satz war auch da.
+
+---
+
+Stefan Weber, 44. Softwareentwickler, seit fünfzehn Jahren.
+
+Angefangen 2009 an der Uni, dann drei befristete Verträge hintereinander — zwei Jahre, zwei Jahre, drei Jahre. Jedes Mal die gleiche Angst im letzten Quartal: Verlängern sie, oder nicht? Tagsüber Code, abends Blogposts, am Wochenende Stack Overflow. 2.847 Antworten, 1.100 Artikel, ein Open-Source-Projekt mit 3.200 Sternen.
+
+**Alles kostenlos.**
+
+Um drei Uhr nachts kam eine Mail: *»Danke, du hast mir das Leben gerettet.«*
+
+Diese Mails habe ich noch.
+
+---
+
+11. März, 16 Uhr, Besprechungsraum 2. Fünfzehn Minuten.
+
+Ich kam mit einem Umschlag heraus.
+
+**Miete 1.240 Euro.** Kind im dritten Schuljahr — **Kita und Hort zusammen 780 Euro**. Mein Vater braucht seit letztem Jahr Pflege, **Pflegeversicherung deckt ein Drittel**. Meine Mutter hat einen Herzschrittmacher. Und die **Befristung** läuft im Juni aus — sie werden nicht verlängern, das weiß ich jetzt.
+
+**Sie haben nichts falsch gemacht.**
+
+Ich habe nicht gefaulenzt. Ich habe nicht innerlich gekündigt. Ich habe nicht mit dem Chef gestritten und nicht auf die falsche Reorg gesetzt. Ich habe härter gearbeitet als alle anderen — so hart, dass ich fünfzehn Jahre Erfahrung einzeln und kostenlos ins Netz geschrieben habe.
+
+---
+
+In derselben Woche meldete die Firma Zahlen.
+
+Der Gründer postete ein Foto vom Strand. Vier Wörter:
+
+**Die Zukunft ist schon da.**
+
+---
+
+Ich hasse KI nicht. Ich benutze sie. Ich bringe es meinem Kind bei.
+
+Was ich hasse, ist **Training ohne Mitteilung**:
+
+**Sie haben es benutzt. Sie haben es nie gesagt. Sie haben nie gezahlt.**
+
+---
+
+Dann habe ich gerechnet.
+
+Fünfzehn Jahre Text, zu dem Preis, den diese Firma für vergleichbare Daten zahlt, sind etwa **drei Jahresgehälter**.
+
+**Bekommen habe ich null.**
+
+Und nicht einmal »wir haben es benutzt« gesagt.
+
+---
+
+Dann wurde mir klar: **Ich musste nie nachprüfen.**
+
+**Der Beweis ist ihre Aufgabe, nicht meine.**
+
+Sie müssen genau eine Frage beantworten:
+
+> **»Was habt ihr benutzt? Legt es offen.«**
+
+---
+
+## Aber einer allein wird ignoriert
+
+Das ist der Punkt.
+
+Wenn ich allein frage, ist das »das Jammern eines freigestellten älteren Engineers«.
+
+**Eine Million, die fragen, ist ein Markt. Zehn Millionen, die fragen, ist Politik.**
+
+Darum muss das weitergehen.
+
+Nicht um die Mitgliederzahl aufzublähen — sondern weil:
+
+> **Nur gemeinsam haben wir die Verhandlungsmacht.**
+> **Nur mit Macht bekommen wir zurück, was von Anfang an unser war.**
+
+---
+
+## Was uns entgegensteht, ist nicht nur KI
+
+Ehrlich: **KI war nur der letzte Finger auf der Waage.**
+
+**Auf der einen Seite: das Alter.**
+
+44, im Lebenslauf steht »15 Jahre Erfahrung«. Der Recruiter legt ihn nach der ersten Zeile weg. Gleiche Arbeit, gleiches Ergebnis — der 29-Jährige kostet 35 Prozent weniger und fragt nicht nach Work-Life-Balance.
+
+Sie nennen das »Anpassung der Personalstruktur«.
+
+**Auf der anderen Seite: die Absolventen dieses Jahres.**
+
+**Befristung ist die Regel, nicht die Ausnahme** — fast die Hälfte der Neueinstellungen ist befristet, und ein Drittel davon wird nicht verlängert. **Ohne Praktikum kein Einstieg**, und Praktika sind oft unbezahlt. Wer nicht aus einem Akademikerhaushalt kommt, kommt oft gar nicht rein.
+
+Sie nennen das »Flexibilisierung des Arbeitsmarkts«.
+
+---
+
+**Und in der Mitte: wir.**
+
+Zwei Eltern — mein Vater braucht Pflege, meine Mutter hat einen Herzschrittmacher. Ein Kind — Kita und Hort 780 Euro.
+
+**Miete 1.240 Euro, Tendenz steigend. Pflegeversicherung deckt ein Drittel. Befristung läuft im Juni aus.**
+
+**Mit 44 heißt es »zu teuer«, mit 54 »zu alt«, mit 64 »Rente reicht nicht«.**
+
+**Das ist keine Geschichte darüber, dass ich mich nicht angestrengt hätte.**
+
+**Das ist eine Geschichte über eine falsch gerechnete Bilanz.**
+
+| Wer gewinnt | Wer zahlt |
+|---|---|
+| KI-Firmen, Bewertung verzehnfacht | Der 44-Jährige, Bewerbung im Nichts |
+| Plattformen, 30 % Provision | Absolventen, 60 Bewerbungen pro Stelle |
+| Vermieter, Mieten +40 % in zehn Jahren | Mieter, keine Aussicht auf Eigentum |
+
+**Und das Material, das die KI gefressen hat, war von Anfang an unseres.**
+
+---
+
+## Was wir wollen, ist sehr groß und sehr klein
+
+| Was wir wollen | In einem Satz |
+|---|---|
+| **Die Rechnung begleichen** | Was habt ihr benutzt? Legt es offen. |
+| **Den Gewinn teilen** | Was habt ihr verdient? Gebt einen Anteil. |
+| **Der Menschheit gehören** | **Jeder Mensch hat einen Anteil** — ob er je etwas geschrieben hat oder nicht |
+
+Keine Wohltätigkeit. Keine Sozialhilfe. **Zurückholen, was genommen wurde.**
+
+---
+
+## Also: drei Dinge
+
+**Kein Geld. Keine Unterschrift. Nichts nachzuschlagen.**
+
+| Erstens | Schick das weiter. An die Kollegin, die freigestellt wurde. An den Studenten, der noch Bewerbungen schreibt. |
+| Zweitens | **Zeig es einem Menschen** und frag: »Ist deins da auch drin?« |
+| Drittens | Wenn du namentlich dabei sein willst → [die Liste ist hier](https://github.com/maolaila/KCP/tree/main/oath) (optional) |
+
+**Einmal geteilt ist mehr wert als zehnmal beigetreten.**
+
+[→ Die Lange Version (2.000 Wörter, sechs Länder)?](narrative/README.md)
 
 ---
 

@@ -5,14 +5,162 @@
 
 ---
 
-## Treinaram com isso. Nunca disseram. Nunca pagaram.
+## Estava usando as minhas palavras
 
-Cada palavra que você escreveu. Cada traço que desenhou. Cada resposta que postou de graça.
-Tudo virou dado de treino. Depois o modelo voltou, e o trabalho sumiu.
+No inverno passado fiz uma pergunta a uma IA.
 
-**Isso não é progresso. É espoliação.**
+Respondeu rápido.
 
-> **"Treino sem avisar"** — um modelo treinado com a sua obra: sem aviso, sem crédito, sem pagamento, sem direito de retirada.
+Na segunda frase, parei.
+
+**Aquela frase era minha.**
+
+Não parecida. **Idêntica.** Até o meu vício estava lá — quando escrevo sobre código, termino sempre com «não pergunte como eu sei».
+
+Também terminava assim.
+
+---
+
+Chamo-me Rafael. Quarenta e dois. São Paulo. Quinze anos escrevendo backend.
+
+2 100 respostas no Stack Overflow. 900 posts. Um projeto open source com 2 600 estrelas.
+
+**Tudo de graça.**
+
+Gente me escrevia às 3 da manhã: «obrigado, você salvou minha vida».
+
+Guardei esses e-mails.
+
+---
+
+11 de março, 16h. RH, sala pequena. Quinze minutos.
+
+Saí com um envelope na mão.
+
+**Financiamento 2.100 reais por mês.** Dois filhos: **escola 890, plano de saúde 620**. Meu pai tem **Alzheimer, cuidador 2.300 por mês**. Minha mãe, pressão alta. E o **contrato PJ** não tem aviso prévio nenhum.
+
+**Não fiz nada de errado.**
+
+Não enrolei. Não fiz «quiet quitting». Não briguei com o chefe. Trabalhei mais que todo mundo — tanto que dei quinze anos de experiência, de graça, um post de cada vez.
+
+---
+
+Na mesma semana, a empresa divulgou o balanço.
+
+O fundador postou uma foto da praia. Quatro palavras:
+
+**O futuro chegou.**
+
+---
+
+Não odeio IA. Uso. Ensino meu filho a usar.
+
+O que odeio é o **treino sem avisar**:
+
+**Usaram. Nunca disseram. Nunca pagaram.**
+
+---
+
+Aí fiz a conta.
+
+Quinze anos de texto, pelo preço que essa empresa paga por dados parecidos: uns **três anos do meu salário**.
+
+**Recebi zero.**
+
+E nem disseram «usamos».
+
+---
+
+Aí entendi: **eu nunca precisei verificar.**
+
+**Provar é trabalho deles, não meu.**
+
+Só precisam responder uma coisa:
+
+> **«O que vocês usaram? Publiquem.»**
+
+---
+
+## Mas um só perguntando, ninguém responde
+
+É esse o ponto.
+
+Eu sozinho perguntando é «um engenheiro quarentão demitido reclamando».
+
+**Um milhão perguntando é mercado. Dez milhões perguntando é política.**
+
+Por isso isso tem que circular.
+
+Não para inflar número de membros — mas porque:
+
+> **Só juntos temos força para negociar.**
+> **E só com força recuperamos o que era nosso desde o começo.**
+
+---
+
+## O que está na nossa frente não é só a IA
+
+Sendo honesto: **a IA foi só o último dedo na balança.**
+
+**De um lado: a idade.**
+
+42 anos, currículo com «quinze anos de experiência». O recrutador larga na primeira linha. Mesma vaga, mesmo resultado — o de 27 custa 40% menos e não reclama.
+
+Chamam isso de «renovação do quadro».
+
+**Do outro lado: quem se forma este ano.**
+
+**Desemprego entre jovens é o dobro da média**, e o que existe é **vaga PJ, contrato temporário, estágio sem bolsa**. Universidade virou pré-requisito para atendente.
+
+Chamam isso de «flexibilização do mercado de trabalho».
+
+---
+
+**E no meio: nós.**
+
+Dois pais — meu pai com Alzheimer e cuidador de 2.300, minha mãe com pressão alta. Dois filhos — escola 890, plano de saúde 620.
+
+**Financiamento 2.100. Contrato PJ, sem aviso prévio. Sem FGTS que dê para segurar.**
+
+**Aos 42 «está caro», aos 52 «não tem mais idade para inovar», aos 62 «o INSS não vai dar».**
+
+**Não é história de não ter me esforçado.**
+
+**É história de conta feita errada.**
+
+| Quem ganha | Quem paga |
+|---|---|
+| Empresas de IA, valuation ×10 | O engenheiro de 42, currículo no vazio |
+| Plataformas, 30% de taxa | Quem se forma agora, 300 currículos por vaga |
+| Locadores, aluguel +50% em dez anos | Inquilinos, sem entrada para casa própria |
+
+**E a matéria que a IA comeu era nossa desde o começo.**
+
+---
+
+## O que queremos é muito grande e muito pequeno
+
+| O que queremos | Em uma linha |
+|---|---|
+| **Acertar a conta** | O que vocês usaram? Publiquem. |
+| **Dividir o lucro** | Quanto ganharam? Paguem uma parte. |
+| **Pertencer à humanidade** | **Todo ser humano tem parte** — tenha escrito algo ou não |
+
+Não é caridade. Não é bolsa. **É recuperar o que levaram.**
+
+---
+
+## Então faça três coisas
+
+**Sem dinheiro. Sem assinatura. Sem verificar nada.**
+
+| Um | Manda isso pra alguém. Pro colega demitido. Pro jovem que ainda manda currículo. |
+| Dois | **Mostra pra uma pessoa** e pergunta: «O teu também tá lá?» |
+| Três | Se quiser deixar o nome → [a lista está aqui](https://github.com/maolaila/KCP/tree/main/oath) (opcional) |
+
+**Uma vez compartilhado vale mais que dez filiações.**
+
+[→ A versão longa (2.000 palavras, seis países)?](narrative/README.md)
 
 ---
 

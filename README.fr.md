@@ -5,14 +5,162 @@
 
 ---
 
-## Ils s'en sont servis pour entraîner. Ils ne l'ont jamais dit. Ils n'ont jamais payé.
+## Elle utilisait mes mots
 
-Chaque mot que tu as écrit. Chaque trait que tu as dessiné. Chaque réponse postée gratuitement.
-Tout est devenu données d'entraînement. Puis le modèle est revenu, et le travail a disparu.
+L'hiver dernier, j'ai posé une question à une IA.
 
-**Ce n'est pas du progrès. C'est de l'accaparement.**
+Elle a répondu vite.
 
-> **« Entraînement sans le dire »** — un modèle entraîné sur ton travail : sans préavis, sans crédit, sans paiement, sans droit de retrait.
+À la deuxième phrase, je me suis arrêté.
+
+**Cette phrase était de moi.**
+
+Pas ressemblante. **Identique.** Même ma mauvaise habitude était là — quand j'écris sur le code, je termine toujours par : « ne me demandez pas comment je le sais. »
+
+Elle terminait pareil.
+
+---
+
+Je m'appelle Julien. Quarante-deux ans. Développeur backend, quinze ans.
+
+2 100 réponses sur Stack Overflow. 900 articles de blog. Un projet open source à 2 600 étoiles.
+
+**Tout gratuit.**
+
+Des gens m'écrivaient à 3 h du matin : « merci, tu m'as sauvé la vie. »
+
+J'ai gardé ces mails.
+
+---
+
+Le 11 mars, 16 h. RH, petite salle de réunion. Quinze minutes.
+
+Je suis ressorti avec une enveloppe.
+
+**Loyer 1 380 euros.** Deux enfants — **crèche 620 euros, cantine et études 340**. **CDD** depuis quatre ans, renouvelé de trimestre en trimestre. Ma mère est en **EHPAD** depuis l'an dernier : **2 400 euros par mois**, dont 1 100 à notre charge.
+
+**Je n'ai rien fait de mal.**
+
+Je n'ai pas tiré au flanc. Je n'ai pas fait de « quiet quitting ». Je ne me suis pas disputé avec mon manager. J'ai travaillé plus que quiconque — tellement que j'ai offert quinze ans d'expertise, gratuitement, un article à la fois.
+
+---
+
+La même semaine, l'entreprise a publié ses résultats.
+
+Le fondateur a posté une photo de la plage. Quatre mots :
+
+**Le futur est là.**
+
+---
+
+Je ne déteste pas l'IA. Je m'en sers. Je l'apprends à mon gamin.
+
+Ce que je déteste, c'est **l'entraînement sans le dire** :
+
+**Ils s'en sont servis. Ils ne l'ont jamais dit. Ils n'ont jamais payé.**
+
+---
+
+Puis j'ai fait le calcul.
+
+Quinze ans de textes, au prix que cette société paie pour des données comparables : environ **trois ans de mon salaire**.
+
+**J'ai touché zéro.**
+
+Et ils n'ont même jamais dit « on l'a utilisé ».
+
+---
+
+Puis j'ai compris : **je n'ai jamais eu à vérifier.**
+
+**La preuve, c'est leur boulot, pas le mien.**
+
+Ils n'ont qu'une phrase à répondre :
+
+> **« Qu'avez-vous utilisé ? Publiez-le. »**
+
+---
+
+## Mais une seule personne qui demande, on l'ignore
+
+Voilà le point.
+
+Moi seul qui demande, c'est « un ingénieur quadragénaire licencié qui râle ».
+
+**Un million qui demandent, c'est un marché. Dix millions qui demandent, c'est de la politique.**
+
+C'est pour ça qu'il faut que ça circule.
+
+Pas pour gonfler un nombre d'adhérents — parce que :
+
+> **C'est ensemble seulement qu'on a le rapport de force pour négocier.**
+> **Et avec ce rapport de force, on récupère ce qui était à nous depuis le début.**
+
+---
+
+## Ce à quoi on se cogne, ce n'est pas que l'IA
+
+Honnêtement : **l'IA n'a été que le dernier doigt sur la balance.**
+
+**D'un côté : l'âge.**
+
+42 ans, CV avec « quinze ans d'expérience ». Le recruteur le pose à la première ligne. Même poste, même résultat — le jeune de 27 ans coûte 30 % de moins et ne réclame pas.
+
+Ils appellent ça « rééquilibrage de la pyramide des âges ».
+
+**De l'autre côté : les diplômés de cette année.**
+
+**CDD, intérim, alternance** — la sortie d'école, c'est rarement un CDI. **Stage sans gratification**, puis « une première expérience exigée pour un poste de débutant ». Et pour ceux qui viennent de quartiers populaires : le nom de famille sur le CV suffit à ne pas être rappelé.
+
+Ils appellent ça « flexibilisation du marché du travail ».
+
+---
+
+**Et au milieu : nous.**
+
+Deux parents — ma mère est en EHPAD, mon père a un pacemaker. Deux enfants, 960 euros de garde et de cantine.
+
+**Loyer 1 380 euros. EHPAD 2 400, dont 1 100 à notre charge. CDD qui s'arrête en juin.**
+
+**À 42 ans on est « trop cher », à 52 « plus dans le moule », à 62 « la retraite ne suffira pas ».**
+
+**Ce n'est pas une histoire d'effort.**
+
+**C'est une histoire de comptes mal faits.**
+
+| Qui gagne | Qui paie |
+|---|---|
+| Les entreprises d'IA, valorisation ×10 | L'ingénieur de 42 ans, CV sans réponse |
+| Les plateformes, 30 % de commission | Les diplômés, 200 candidatures pour un poste |
+| Les bailleurs, loyers +35 % en dix ans | Les locataires, jamais propriétaires |
+
+**Et la matière que l'IA a mangée était à nous depuis le début.**
+
+---
+
+## Ce qu'on veut est à la fois très grand et très petit
+
+| Ce qu'on veut | En une ligne |
+|---|---|
+| **Régler les comptes** | Qu'avez-vous utilisé ? Publiez-le. |
+| **Partager le profit** | Combien avez-vous gagné ? Payez une part. |
+| **Appartenir à l'humanité** | **Chaque être humain a une part** — qu'il ait écrit ou non |
+
+Pas de la charité. Pas de l'assistanat. **Reprendre ce qui a été pris.**
+
+---
+
+## Donc trois choses
+
+**Pas d'argent. Pas de signature. Rien à vérifier.**
+
+| Un | Envoie ça à quelqu'un. Au collègue licencié. Au jeune qui envoie encore des candidatures. |
+| Deux | **Montre-le à une personne** et demande : « Tes trucs sont là-dedans aussi ? » |
+| Trois | Si tu veux laisser ton nom → [la liste est ici](https://github.com/maolaila/KCP/tree/main/oath) (facultatif) |
+
+**Un seul partage vaut dix adhésions.**
+
+[→ La version longue (2 000 mots, six pays) ?](narrative/README.md)
 
 ---
 
